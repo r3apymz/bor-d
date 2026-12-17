@@ -1,0 +1,17 @@
+name = "bord-api"
+main = "src/index.ts"
+compatibility_date = "2024-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Comma-separated emails allowed to create accounts. Set the real list with:
+#   npx wrangler secret put ALLOWED_EMAILS
+[vars]
+ALLOWED_ORIGINS = "tauri://localhost,http://tauri.localhost,https://tauri.localhost,https://localhost,http://localhost,http://localhost:5173"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "bord"
+# Created with `npx wrangler d1 create bord`
+database_id = "b12b9922-0c6b-497b-aa25-a129589d028b"
+migrations_dir = "migrations"
+
